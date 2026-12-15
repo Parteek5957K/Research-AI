@@ -6,9 +6,6 @@ A LangGraph multi-agent system that researches any topic and produces a structur
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Local-first](https://img.shields.io/badge/runs-locally-green)
 
-**Repository:** https://github.com/pypi-ahmad/multi-agent-research-assistant
-
-This project is free, open-source, and community-driven. It runs entirely on your own machine with your own API keys. Cloning it, testing it, filing bugs, suggesting features, and sending pull requests are all genuinely welcome; see [Contributing](#contributing) below.
 
 ## Contents
 
