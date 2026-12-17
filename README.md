@@ -147,6 +147,3 @@ Set in `config.py` / overridable via environment variables:
 - `REASONING_TIMEOUT_SECONDS`: request timeout for the planner/critic/writer reasoning model (default `60`)
 - `OLLAMA_TIMEOUT_SECONDS`: request timeout for the local researcher-side Ollama model (default `90`)
 
-## Disclaimer & Data Responsibility
-
-Everything this app processes, your research queries, uploaded PDFs, and generated reports, is **100% your responsibility**. It runs on your own machine with your own API keys; nothing is sent anywhere except to whichever provider you've configured (an OpenAI-compatible API, Agnes AI, and/or your own local Ollama), plus DuckDuckGo/arXiv for search. Research history is stored locally and unencrypted in `data/history.json`. Please read the full [DISCLAIMER.md](DISCLAIMER.md) before using this with anything sensitive, and see [SECURITY.md](SECURITY.md) to report a vulnerability privately.
