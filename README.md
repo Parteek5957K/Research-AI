@@ -2,7 +2,6 @@
 
 A LangGraph multi-agent system that researches any topic and produces a structured, cited report, with a Streamlit UI on top.
 
-![License: MIT](https://img.shields.io/badge/license-MIT-yellow)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Local-first](https://img.shields.io/badge/runs-locally-green)
 
